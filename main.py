@@ -3,7 +3,7 @@
 
 import os
 
-JOKE = "My Wi-Fi password was 'admin' until a hacker changed it \u2014 now I have to email him for permission to use my own internet."
+JOKE = "My Wi-Fi password was 'admin' until a hacker changed it \u2014 now I email him for permission to use my own internet."
 
 def main():
     os.makedirs("/output", exist_ok=True)
